@@ -49,16 +49,32 @@ I build scalable web and mobile applications with a strong focus on performance,
 
 ### 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/mangesh2307)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://yourwebsite.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your@email.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/YOUR_USERNAME)
 
 <br>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mangesh9326&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mangesh9326&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mangesh9326&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 📊 GitHub Analytics
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+<img width="49%" src="https://gitshine.com/api?username=Mangesh9326&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=C084FC&text_color=D1D5DB" alt="GitHub Stats"/>
+<img width="49%" src="https://gitshine.com/api/top-langs/?username=Mangesh9326&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=D1D5DB" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Mangesh9326&theme=dark&hide_border=true&background=0D1117&ring=C084FC&fire=7C3AED&currStreakLabel=C084FC&sideLabels=D1D5DB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://gitshine.com/graph?username=Mangesh9326&bg_color=0D1117&color=D1D5DB&title_color=C084FC&line=C084FC&point=FFFFFF&area_color=7C3AED&area=true&hide_border=true&hide_title=true&days=90" alt="GitHub Activity Graph"/>
+
+</div>
+
+<div align="center">
+
+### 💜 Code • Build • Automate • Repeat
+
+</div>
