@@ -64,13 +64,13 @@ I build scalable web and mobile applications with a strong focus on performance,
 <img width="49%" src="https://gitshine.com/api/top-langs/?username=Mangesh9326&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=D1D5DB" alt="Top Languages"/>
 
 <br/><br/>
-
+<!--
 <img width="70%" src="https://streak-stats.demolab.com?user=Mangesh9326&theme=dark&hide_border=true&background=0D1117&ring=C084FC&fire=7C3AED&currStreakLabel=C084FC&sideLabels=D1D5DB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
 
 <br/><br/>
 
 <img width="95%" src="https://gitshine.com/graph?username=Mangesh9326&bg_color=0D1117&color=D1D5DB&title_color=C084FC&line=C084FC&point=FFFFFF&area_color=7C3AED&area=true&hide_border=true&hide_title=true&days=90" alt="GitHub Activity Graph"/>
-
+-->
 </div>
 
 <div align="center">
